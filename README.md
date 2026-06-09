@@ -1,8 +1,4 @@
-Aqui está o README completo, formatado e pronto. É só copiar tudo que está dentro do bloco de código abaixo e colar no seu arquivo `README.md` no GitHub.
 
-Ele já cobre todos os pontos exigidos pela rubrica de avaliação da FIAP (arquitetura, testes, relacionamentos e tratamento de erros).
-
-```markdown
 # 🛰️ SafeShelter - API de Beacon de Emergência Satelital
 
 **Global Solution 2026/1 - FIAP (Economia Espacial)**
@@ -136,9 +132,9 @@ Atualiza o estado do atendimento, otimizando recursos para que outras equipes sa
 
 ## 👨‍💻 Desenvolvedores (Equipe SafeShelter)
 
-* **[Seu Nome Completo]** - RM: [Seu RM]
-* **[Nome do(a) Colega]** - RM: [RM do(a) Colega]
-* **[Nome do(a) Colega]** - RM: [RM do(a) Colega]
+* **Gabriel Costa Solano** - RM: 562325
+* **Kaiky Pereira Rodrigues** - RM: 564578
+* **Leandro Guarido** - RM: 561760
 
 ```
 
